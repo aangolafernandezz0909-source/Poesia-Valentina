@@ -1,0 +1,222 @@
+@charset "UTF-8";
+
+*{
+    padding: 0px;
+    margin:0px ;
+}
+
+@font-face {
+    font-family:'alura' ;
+    src: url('fontes/Allura/Allura-Regular.ttf')format('truetype');
+}
+
+@font-face {
+    font-family:'satis' ;
+    src: url('fontes/Satisfy/Satisfy-Regular.ttf')format('truetype');
+}
+
+
+:root{
+    --color1:#d92200;
+    --color2:#0c0501;
+    --color3:#fff;
+}
+
+body{
+    background-image: linear-gradient(45deg,var(--color1),var(--color2));
+    font-family: 'satis'
+}
+
+
+header{
+background-image: linear-gradient(to bottom,var(--color1),var(--color2));
+min-height: 200px;
+color:var(--color3);
+text-align: center;
+padding: 20px;
+border-bottom: 2px solid white;
+
+font-size: 20px;
+}
+
+header>h1{
+    font-size: 45px;
+    padding-bottom: 30px;
+    padding-top: 30px;
+    font-weight: bolder;
+    
+}
+#vaness{
+   
+    padding-bottom: 20px;
+     font-family: 'satis';
+     font-size: 1.5em;
+
+}
+a{
+    text-decoration: none;
+ 
+       color: orangered;
+    transition: 0.3s;
+}
+
+a:hover{
+    text-shadow: 2px 2px 10px black;
+       color: orange;
+    text-decoration: underline;
+    transform: scale(1.1);
+}
+
+#deserto{
+    font-weight: normal;
+    text-decoration: underline;
+    font-size: 1.2em;
+}
+
+/*div#vans1{
+    border: 2px solid var(--color1);
+    min-width: 300px;
+    max-width: 2000px;
+    height: 400px;
+    
+    background-image: url('img/image_2b37b784.png');
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position: center top;
+    border-radius: 10px;
+    box-shadow: inset 10px 10px 100px black;
+    margin: 5px;
+    border-bottom: 2px solid white;
+    border-right: 2px solid white;
+}*/
+
+nav{
+    background-image: linear-gradient(to right,var(--color1),transparent);
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+    margin-bottom: 18px;
+    margin-top: 15px;
+
+}
+
+section{
+    padding: 15px;
+    padding-top: 5vh;
+    padding-bottom: 5vh;
+    line-height: 2em;
+    font-size: 2em;
+    color: black;
+}
+
+section.normal{
+    background-image:linear-gradient(45deg,white,#ffa600bb)
+    text-shadow 2px 2px 5px black;
+  
+
+}
+
+section.normal>p{
+
+    border-left: 1px groove white;
+    border-bottom: 1px groove white;
+    background-image: linear-gradient(to right,var(--color1),transparent);
+    border-radius: 15px;
+    padding: 15px;
+    color: white;
+     text-shadow: 2px 2px 5px black;
+   
+}
+
+section#imgs1{
+    background-image: url('img/pexels-gpop-nl-451536741-15729783.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    box-shadow: inset 20px 20px 40px black;
+}
+
+section#imgs1>p{
+    background-color: #000000c0;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    max-width:800px ;
+
+}
+
+section#imgs2{
+    background-image: url('img/pexels-marcelo-rodrigo-215593560-35345634.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    box-shadow: inset 40px 40px 100px black;
+}
+
+section#imgs2>p{
+    background-color: #000000bb;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    max-width:800px ;
+
+}
+
+section#imgs3{
+    background-image: url('img/Premium-Photo-Beautiful-evening-desert-landscape-54c19be6442bd7377855662dcef7b424.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    box-shadow: inset 40px 40px 100px black;
+}
+
+section#imgs3>p{
+    background-color: #000000bb;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    max-width:800px ;
+
+}
+
+section#imgs4{
+    background-image: url('img/Sad-Person-Background-Images-HD-Pictures-and-Wallpaper-For-Free-Download-Pngtre-873c6d94e77490a27f56c887c5ce0e1f.jpg');
+    background-position: center center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    box-shadow: inset 40px 40px 100px black;
+}
+
+section#imgs4>p{
+    background-color: #000000bb;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    max-width:800px ;
+
+}
+
+footer{
+    color: white;
+    text-align: center;
+    font-size: 1.2em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+
+}
+
+img{
+    margin: auto;
+    display: block;
+    border-radius: 10px;
+    box-shadow: inset 50px 50px 100px;
+    border: 2px solid var(--color1);
+    border-bottom: 2px solid white;
+    border-right: 2px solid white;
+    box-shadow: 5px 5px 50px var(--color1);
+    width: 95%;
+}
